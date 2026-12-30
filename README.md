@@ -185,3 +185,4 @@ Information Technology Engineering Student
 
 Developed as part of an internship learning project.
 
+<img width="2932" height="1578" alt="image" src="https://github.com/user-attachments/assets/ab72063d-d23b-4a0f-b458-fe714a4c93d5" />
