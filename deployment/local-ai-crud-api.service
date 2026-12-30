@@ -1,0 +1,14 @@
+[Unit]
+Description=Local AI CRUD API
+After=network.target ollama.service
+Wants=ollama.service
+
+[Service]
+User=hriday
+WorkingDirectory=/home/hriday/local-ai-crud-api
+ExecStart=/home/hriday/local-ai-crud-api/.venv/bin/uvicorn main:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
