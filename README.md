@@ -186,5 +186,9 @@ Information Technology Engineering Student
 Developed as part of an internship learning project.
 
 <img width="2932" height="1578" alt="image" src="https://github.com/user-attachments/assets/ab72063d-d23b-4a0f-b458-fe714a4c93d5" />
+<img width="2940" height="1400" alt="image" src="https://github.com/user-attachments/assets/efd7bf5c-0808-454d-857e-7ea6e0200524" />
 <img width="2896" height="1640" alt="image" src="https://github.com/user-attachments/assets/cfa67ee8-7177-48e6-af8b-e772d2438543" />
+<img width="2898" height="1666" alt="image" src="https://github.com/user-attachments/assets/12a03918-f08b-4bd3-ada5-090b76eaad15" />
+<img width="2900" height="1650" alt="image" src="https://github.com/user-attachments/assets/e3b24780-8918-4f8c-bc6d-4e8f8f473ee9" />
+
 
